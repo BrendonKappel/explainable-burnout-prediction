@@ -3,4 +3,5 @@ __pycache__/
 .env
 AGENTS.md
 models/
-outputs/
+/outputs/*
+!/outputs/synthetic_inputs_2026-11-28_181224/

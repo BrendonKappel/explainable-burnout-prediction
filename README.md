@@ -62,9 +62,16 @@ explainable-burnout-prediction/
 ├── notebooks/
 │   └── burnout_prediction.ipynb
 ├── outputs/                     # gerada localmente na previsão
+│   └── synthetic_inputs_AAAA-MM-DD_HHMMSS/
+│       ├── explanations/
+│       │   ├── registro_001.png
+│       │   ├── ...
+│       │   └── registro_010.png
+│       └── predictions.csv
 ├── references/
 │   ├── denning_article.pdf
-│   └── denning_questionnaires.docx
+│   ├── denning_questionnaires.docx
+│   └── denning_questionnaire_mapping.csv
 ├── preprocess.py
 ├── train.py
 ├── predict.py
@@ -77,7 +84,9 @@ explainable-burnout-prediction/
 - `train.py` treina a pipeline selecionada com a base completa e a salva em `models/burnout_model.pkl`.
 - `predict.py` recebe um CSV e gera as previsões e as explicações individuais.
 - `notebooks/` reúne a análise dos dados, a comparação dos modelos e a avaliação experimental.
-- `references/` reúne o artigo de origem e os materiais dos questionários.
+- `data/` reúne a base de dados original utilizada no treinamento e na avaliação dos modelos (`training/`) e os dados de entrada utilizados para gerar previsões (`inputs/`), ambos em formato CSV.
+- `outputs/` armazena os resultados das previsões em arquivos CSV e os gráficos explicativos individuais gerados pela técnica SHAP em formato PNG.
+- `references/` reúne o artigo de origem, os materiais dos questionários e o CSV de correspondência entre as perguntas originais e as respectivas variáveis codificadas.
 - `requirements.txt` fixa as versões das dependências.
 
 ## 7. Tecnologias utilizadas
@@ -145,7 +154,7 @@ Envie os atributos no formato da base original. A pipeline aplica as transforma�
 
 ## 11. Dados sintéticos
 
-O arquivo `data/inputs/synthetic_inputs.csv` contém dez registros fictícios, gerados artificialmente com o objetivo exclusivo de demonstrar o funcionamento do sistema de previsão e explicabilidade. Esses registros não são utilizados para avaliar o desempenho do modelo ou extrair conclusões científicas.
+Os dados sintéticos utilizados na demonstração estão disponíveis no arquivo `data/inputs/synthetic_inputs.csv`. A execução de demonstração incluída no repositório contém o arquivo `predictions.csv` e dez gráficos explicativos individuais gerados pela técnica SHAP. Esses registros não são utilizados para avaliar o desempenho do modelo ou extrair conclusões científicas. 
 
 ## 12. Arquivos de saída
 

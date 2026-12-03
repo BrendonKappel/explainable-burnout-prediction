@@ -1,0 +1,11 @@
+﻿arquivo_entrada,registro,classe_prevista,probabilidade_classe_1,grafico
+synthetic_inputs.csv,registro_001,1,0.6538841,explanations/registro_001.png
+synthetic_inputs.csv,registro_002,0,0.29537308,explanations/registro_002.png
+synthetic_inputs.csv,registro_003,1,0.6095496,explanations/registro_003.png
+synthetic_inputs.csv,registro_004,1,0.54702514,explanations/registro_004.png
+synthetic_inputs.csv,registro_005,0,0.25874093,explanations/registro_005.png
+synthetic_inputs.csv,registro_006,1,0.9556276,explanations/registro_006.png
+synthetic_inputs.csv,registro_007,1,0.94243157,explanations/registro_007.png
+synthetic_inputs.csv,registro_008,1,0.9519011,explanations/registro_008.png
+synthetic_inputs.csv,registro_009,1,0.8825526,explanations/registro_009.png
+synthetic_inputs.csv,registro_010,1,0.8837146,explanations/registro_010.png
